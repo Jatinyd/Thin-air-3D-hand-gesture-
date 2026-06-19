@@ -2,7 +2,7 @@
 Folder highlights
 Voxel Architect project uses pure JS/Three.js for browser-based hand-gesture control, featuring creation, rotation, and gravity effects in v5.1.
 
-# VolexScratch
+
 
 A gesture-controlled 3D voxel editor built **from scratch** for the web.  
 No Python runtime. No OpenCV backend. Just pure **HTML + CSS + Vanilla JavaScript + Three.js**.
